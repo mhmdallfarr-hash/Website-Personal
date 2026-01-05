@@ -1,0 +1,92 @@
+<!doctype html><!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Perkenalan Diri — Muhammad Umar Faruq</title>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <div class="container">
+    <header>
+      <div class="avatar card">
+        <img src="effaarr.jpg.jpeg" alt="Foto Profil"> 
+      </div>
+
+      <div class="title">
+        <h1>Muhammad Umar Faruq</h1>
+        <p class="lead">Mahasiswa Teknik Informatika yang antusias dalam pengembangan web dan teknologi digital.</p>
+      </div>
+
+      <nav>
+        <button onclick="scrollToSection('about')">Tentang</button>
+        <button onclick="scrollToSection('projects')">Proyek</button>
+        <button class="primary" onclick="scrollToSection('contact')">Hubungi</button>
+      </nav>
+    </header>
+
+    <main>
+      <section class="about card" id="about">
+        <h2>Perkenalan</h2>
+        <p>
+          Halo! Saya <strong>Muhammad Umar Faruq</strong>, seorang Mahasiswa Teknik Informatika Fakultas Ilmu Komputer, Universitas Lancang Kuning.
+          Saya memiliki minat pada pengembangan web, pemrograman, sistem informasi, serta teknologi digital modern.
+          Saya suka membuat aplikasi atau website yang fungsional, rapi, dan mudah digunakan.
+        </p>
+
+        <h3>Keahlian</h3>
+        <div class="skills">
+          <span class="chip">HTML</span>
+          <span class="chip">CSS</span>
+          <span class="chip">JavaScript</span>
+          <span class="chip">Responsive Design</span>
+        </div>
+
+        <h3>Tentang Singkat</h3>
+        <p>
+          Selama berkuliah di Teknik Informatika, saya mempelajari pemrograman, pengembangan web,
+          basis data, jaringan komputer, dan mini project seperti sistem berbasis PHP dan JavaScript.
+          Saya terus mengembangkan kemampuan dan terbuka untuk proyek maupun kolaborasi.
+        </p>
+
+        <div class="btn-group">
+          <button onclick="downloadVCard()">Unduh vCard</button>
+        </div>
+      </section>
+
+      <aside class="right">
+        <div class="card" id="contact">
+          <h3>Kontak</h3>
+          <ul class="contact-list">
+            <li><div class="icon">✉️</div><div><strong>Email</strong><br><a href="mailto:muhammadumarfaruq@gmail.com">maarrew.x@icloud.com</a></div></li>
+            <li><div class="icon">📱</div><div><strong>Telepon</strong><br>+62 877 0358 4237</div></li>
+            <li><div class="icon">🔗</div><div><strong>Website</strong><br><a href="#">www.portfoliofaruq.com</a></div></li>
+          </ul>
+        </div>
+
+        <div class="card" id="projects">
+          <h3>Proyek Terbaru</h3>
+          <p>- Website Penjualan Baju dengan PHP dan MySQL<br>- Website Portfolio Pribadi (HTML/CSS/JS)</p>
+        </div>
+
+        <div class="card">
+          <h3>Skills Progress</h3>
+          <progress value="85" max="100"></progress>
+          <progress value="75" max="100"></progress>
+          <progress value="65" max="100"></progress>
+          <small>HTML — CSS — JavaScript</small>
+        </div>
+      </aside>
+    </main>
+
+    <footer>
+      © <span id="year"></span> Muhammad Umar Faruq — Dibuat dengan HTML, CSS & JavaScript
+    </footer>
+  </div>
+
+  <!-- File JS -->
+  <script src="script.js"></script>
+</body>
+</html>
